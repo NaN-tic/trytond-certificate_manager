@@ -122,3 +122,15 @@ msgstr ""
 "Vàlid des de: %(valid_from)s\n"
 "Vàlid fins a: %(valid_until)s\n"
 "Empremta SHA-256: %(fingerprint)s"
+
+msgctxt "model:certificate,string:"
+msgid "Certificate"
+msgstr "Gestió de certificats"
+
+msgctxt "model:certificate.load_pkcs12.start,string:"
+msgid "Certificate Load Pkcs12 Start"
+msgstr "Inici de la càrrega de PKCS#12"
+
+msgctxt "model:ir.message,text:msg_missing_private_key"
+msgid "Missing Private Key"
+msgstr "Falta la clau privada"
